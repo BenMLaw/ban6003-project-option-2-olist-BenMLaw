@@ -53,3 +53,4 @@ delivery_days,float64,Calendar days from purchase to actual delivery,orders,deli
 delivered_late,Int64,1 if delivered after the promised date,orders,date-level comparison; delivered orders only,target,Missing for undelivered orders.
 high_review_score,Int64,1 if last review score is 4 or higher,order_reviews,review_score_last >= 4,target,Missing where no review exists.
 is_canceled,Int64,"1 if canceled, 0 if delivered",orders,status mapping; other statuses missing,target,Unavailable and in-flight statuses left missing.
+purchase_ym,str,Year and month of purchase (YYYY-MM),orders,order_purchase_timestamp to monthly period,predictor_purchase_time,Used as a time fixed effect. Reference month is 2017-08.

@@ -1,0 +1,3 @@
+model,MAE_days,RMSE_days,R_squared
+Baseline (training mean),6.227,9.247,-0.0
+OLS delivery_days,4.927,7.875,0.275
