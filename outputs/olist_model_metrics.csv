@@ -1,0 +1,5 @@
+task,model,accuracy,precision,recall,roc_auc,avg_precision,MAE_days,RMSE_days,R_squared
+delivered_late (classification),Baseline (always on time),0.934,0.0,0.0,0.5,0.066,,,
+delivered_late (classification),Logistic regression,0.707,0.139,0.663,0.753,0.225,,,
+delivery_days (regression),Baseline (training mean),,,,,,6.227,9.247,-0.0
+delivery_days (regression),OLS delivery_days,,,,,,4.927,7.875,0.275
