@@ -8,3 +8,5 @@ ipykernel
 python-dotenv
 setuptools<81
 statsmodels
+
+duckdb
